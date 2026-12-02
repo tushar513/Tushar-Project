@@ -1,0 +1,18 @@
+/* assets/styles.css - JalSathi operational card and status styling */
+.jalsathi-badge-normal { background-color: #dcfce7; color: #166534;
+  padding: 2px 10px; border-radius: 4px; font-weight: 600; }
+.jalsathi-badge-low { background-color: #fef9c3; color: #854d0e;
+  padding: 2px 10px; border-radius: 4px; font-weight: 600; }
+.jalsathi-badge-crit { background-color: #fee2e2; color: #991b1b;
+  padding: 2px 10px; border-radius: 4px; font-weight: 600; }
+.jalsathi-source-tag { font-size: 0.82rem; color: #475569;
+  font-style: italic; }
+.jalsathi-banner { background: linear-gradient(90deg, #0e7490, #0891b2);
+  color: #ffffff; padding: 14px 22px; border-radius: 10px;
+  margin-bottom: 14px; }
+.jalsathi-banner h2 { margin: 0; color: #ffffff; font-size: 1.5rem; }
+.jalsathi-banner p { margin: 2px 0 0 0; opacity: 0.9; font-size: 0.9rem; }
+.jalsathi-card { background: #ffffff; border: 1px solid #cfe5ee;
+  border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
+.jalsathi-card h4 { margin: 0 0 2px 0; color: #0f2a33; }
+.jalsathi-big { font-size: 2.1rem; font-weight: 700; color: #0e7490; }
